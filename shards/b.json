@@ -1,0 +1,29 @@
+{
+  "entries": [
+    {
+      "e": "2027-12-13",
+      "h": "b901d82e2826669da2a22b9327f6bbc5055ebac6350e55d6fa19a2100abdc485",
+      "m": "",
+      "n": 5,
+      "s": "r",
+      "t": "complete",
+      "x": 0
+    },
+    {
+      "e": "2027-06-30",
+      "h": "bf09e810906f626fa99bfa046634c4f3cfa30fd413b2716a13fe79b98406ca83",
+      "m": "",
+      "n": 5,
+      "s": "a",
+      "t": "viral-vector",
+      "x": 0
+    }
+  ],
+  "format": "hcct-registry-shard/2",
+  "key_id": "hcct-qms-registry-2026-12",
+  "prefix": "b",
+  "product": "qms",
+  "registry_version": 1,
+  "signature": "AfxSeXnAVAgZsSpCyi9QfaDlhECrKAkoByY-DOtiV-gHcbQiwPWTLmA65QBLEpi53bnwtfwbwneKRiW7H2qIlw",
+  "version": 1
+}

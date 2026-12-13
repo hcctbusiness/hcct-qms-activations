@@ -1,0 +1,38 @@
+{
+  "entries": [
+    {
+      "e": "2027-06-30",
+      "h": "8332d1267e510bcf267fec714c496b245dd0596aaf9a44da599f842b9cebbc73",
+      "m": "",
+      "n": 5,
+      "s": "a",
+      "t": "radiopharmaceutical",
+      "x": 0
+    },
+    {
+      "e": "2027-06-30",
+      "h": "838c00d8de1c939f3d53a47e7ed92b6c60786a0b81cc14171d9f447a17bb67f1",
+      "m": "",
+      "n": 5,
+      "s": "a",
+      "t": "protein",
+      "x": 0
+    },
+    {
+      "e": "2027-06-30",
+      "h": "8394aee9ee77216941d664367357f55b7266c6df62c021dfbc51d76edf06e1b9",
+      "m": "",
+      "n": 5,
+      "s": "a",
+      "t": "antibody",
+      "x": 0
+    }
+  ],
+  "format": "hcct-registry-shard/2",
+  "key_id": "hcct-qms-registry-2026-12",
+  "prefix": "8",
+  "product": "qms",
+  "registry_version": 1,
+  "signature": "hgt1U_uyNzWQL1b_3n1l--bci8t7c-cDuXwcltUQtxVwIE2PDUO950SNTaBl5UHYL3hXWXqhOQDREXRbHctBkQ",
+  "version": 1
+}

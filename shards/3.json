@@ -1,0 +1,20 @@
+{
+  "entries": [
+    {
+      "e": "2027-06-30",
+      "h": "3a783d3ecc09e8f878df6d5f2664f3aa208083f697ca98546335c9e6cd04f22e",
+      "m": "",
+      "n": 5,
+      "s": "a",
+      "t": "vaccine",
+      "x": 0
+    }
+  ],
+  "format": "hcct-registry-shard/2",
+  "key_id": "hcct-qms-registry-2026-12",
+  "prefix": "3",
+  "product": "qms",
+  "registry_version": 1,
+  "signature": "KDl6HNB8mRKwuMQMqFRVbXDGUQPcp6BQNoHjBBoNI1wK_mm0RPqiL4p7LrA4v0rCECZOugp1mM_YuPYXPAKkog",
+  "version": 1
+}

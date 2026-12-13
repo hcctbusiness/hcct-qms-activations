@@ -1,0 +1,20 @@
+{
+  "entries": [
+    {
+      "e": "2027-06-30",
+      "h": "d06424c7a384a06ce4e9b5c68829908adf87164a46c06ee6b514cc4c5c2eeba5",
+      "m": "",
+      "n": 5,
+      "s": "a",
+      "t": "nucleic-acid",
+      "x": 0
+    }
+  ],
+  "format": "hcct-registry-shard/2",
+  "key_id": "hcct-qms-registry-2026-12",
+  "prefix": "d",
+  "product": "qms",
+  "registry_version": 1,
+  "signature": "F2aGtdIXV_9k414crFr4S4YgsBYwMAM6b4WfK3zmMiMj7T61P_IVIsuBHPKCXF8W2D10p9qFb1m1PImlAA498g",
+  "version": 1
+}

@@ -1,0 +1,20 @@
+{
+  "entries": [
+    {
+      "e": "2027-06-30",
+      "h": "f83efe3c0b51c864284c35e53b46154f45c5f1d1b88eae9048ac3efc206715fe",
+      "m": "",
+      "n": 5,
+      "s": "a",
+      "t": "cell-therapy",
+      "x": 0
+    }
+  ],
+  "format": "hcct-registry-shard/2",
+  "key_id": "hcct-qms-registry-2026-12",
+  "prefix": "f",
+  "product": "qms",
+  "registry_version": 1,
+  "signature": "3sbvpihNoONVVW6gdkJeFKQum_b9rKVpJabdsx2MrRFAqIYShLBNfwksa1OyoFyykLQA5DSWgI3rx3nRzW-1Xw",
+  "version": 1
+}

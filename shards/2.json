@@ -1,0 +1,29 @@
+{
+  "entries": [
+    {
+      "e": "2027-06-30",
+      "h": "219efc51f593bb6eff4bacad442cb627b1a14042e4502a8e29f09047c5726a58",
+      "m": "",
+      "n": 5,
+      "s": "a",
+      "t": "small-molecule",
+      "x": 0
+    },
+    {
+      "e": "2027-06-30",
+      "h": "2b46f470e0e085ac093199357d892136f13520c8c52b960ea68cee681aa439fc",
+      "m": "",
+      "n": 5,
+      "s": "a",
+      "t": "adc",
+      "x": 0
+    }
+  ],
+  "format": "hcct-registry-shard/2",
+  "key_id": "hcct-qms-registry-2026-12",
+  "prefix": "2",
+  "product": "qms",
+  "registry_version": 1,
+  "signature": "WlxmZQgaBXSmaATlnBPIWVsSr83H55GXV50vlj4A6y5sdZ4zeOtdbme12Mp7CCjHVd8l7d4NMxMQ61og_3C8pQ",
+  "version": 1
+}

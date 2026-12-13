@@ -1,0 +1,29 @@
+{
+  "entries": [
+    {
+      "e": "2027-06-30",
+      "h": "19839d115f38e6d9505524b5c2f9d54c7917c7c21ff019cb95106f3363246c18",
+      "m": "",
+      "n": 5,
+      "s": "a",
+      "t": "peptide",
+      "x": 0
+    },
+    {
+      "e": "2027-06-30",
+      "h": "1daad41dc817de8594bea0e96e15c1d716d7cc6176fda313e04ed1bc8bf692fe",
+      "m": "",
+      "n": 5,
+      "s": "a",
+      "t": "gene-editing",
+      "x": 0
+    }
+  ],
+  "format": "hcct-registry-shard/2",
+  "key_id": "hcct-qms-registry-2026-12",
+  "prefix": "1",
+  "product": "qms",
+  "registry_version": 1,
+  "signature": "5mRxn4NFIDlIOtRzvr2u0Lm06vJ_ppO2mrVZld4S_ahayajF12KV_OML1Vz6503UUtUSwESJQCdqFAot4xoorQ",
+  "version": 1
+}

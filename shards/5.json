@@ -1,0 +1,29 @@
+{
+  "entries": [
+    {
+      "e": "2026-01-01",
+      "h": "5172cb85a5767f85e9153d79b829b01159bfeef3485fd102bcf4bff5b358b23c",
+      "m": "",
+      "n": 5,
+      "s": "a",
+      "t": "complete",
+      "x": 0
+    },
+    {
+      "e": "2027-06-30",
+      "h": "5f7b6288a669a805e590c3d751cad4d50ead06f1f0ded7a33b242240918ca3a8",
+      "m": "",
+      "n": 5,
+      "s": "a",
+      "t": "herbal",
+      "x": 0
+    }
+  ],
+  "format": "hcct-registry-shard/2",
+  "key_id": "hcct-qms-registry-2026-12",
+  "prefix": "5",
+  "product": "qms",
+  "registry_version": 1,
+  "signature": "dyLauzh79YVasuybfGQbkmdhAR_Uc25pm8szSiE6kJRcMdgxMpY5cHZGFlyqYFI3ICYEwqZSFaqGdzj4rha5vA",
+  "version": 1
+}

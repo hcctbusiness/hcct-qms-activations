@@ -1,0 +1,20 @@
+{
+  "entries": [
+    {
+      "e": "2027-06-30",
+      "h": "e508bd395fa95390aa2c2965fd18bda552b690327b818b3eb03ed56649796933",
+      "m": "",
+      "n": 5,
+      "s": "a",
+      "t": "collagen",
+      "x": 0
+    }
+  ],
+  "format": "hcct-registry-shard/2",
+  "key_id": "hcct-qms-registry-2026-12",
+  "prefix": "e",
+  "product": "qms",
+  "registry_version": 1,
+  "signature": "uAycaFhlQS_vAvEgK-wjeErdSHEOylZcGjNrcwAho3wlU_ux-MX-ZjDZOfWJUEXJsT6HBAOo1rlu46RazG0rTg",
+  "version": 1
+}

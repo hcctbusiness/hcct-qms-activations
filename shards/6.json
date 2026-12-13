@@ -1,0 +1,20 @@
+{
+  "entries": [
+    {
+      "e": "2027-06-30",
+      "h": "6b3e0f43f61614b88892b191abb891ce7a1d1ad585f91b6eea3359d937a46baa",
+      "m": "",
+      "n": 5,
+      "s": "a",
+      "t": "exosome",
+      "x": 0
+    }
+  ],
+  "format": "hcct-registry-shard/2",
+  "key_id": "hcct-qms-registry-2026-12",
+  "prefix": "6",
+  "product": "qms",
+  "registry_version": 1,
+  "signature": "Ruv7d1-datM280w1Fh7JuThuINmYTZdmWJycU7UV3YcAaEEDSHdnsId58nTHMTl9l9ax8juPGuTPo-cE_UnZ-w",
+  "version": 1
+}
