@@ -1,12 +1,12 @@
 {
   "expires_at": "2026-12-28",
   "format": "hcct-registry-manifest/2",
-  "generated_at": "2026-12-14T01:22:15Z",
+  "generated_at": "2026-12-14T08:54:37Z",
   "issued_at": "2026-12-14",
   "key_id": "hcct-qms-registry-2026-12",
   "prefix_len": 1,
   "product": "qms",
-  "signature": "dJPdkkk3njJtBJzR8OSR2QiLGWHhy4nQO7YmBD6lvSE1qItRi0X1HB2XsaQzQ4yaIh9ZZ0koHSF0wmxyTslOtg",
-  "total_entries": 16,
-  "version": 2
+  "signature": "HCXHFUg5VPGs924lH_Ioxa9t5BZbrW4Q08Gvji9eGnlcKay-bhPFHedae0Qts0scp43icKlNk16ezZUs8BCvcg",
+  "total_entries": 1024,
+  "version": 3
 }
