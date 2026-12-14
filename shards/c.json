@@ -4,7 +4,7 @@
   "key_id": "hcct-qms-registry-2026-12",
   "prefix": "c",
   "product": "qms",
-  "registry_version": 1,
-  "signature": "tfxlFxdpDUjUH69U7YMlHdjYDy3gWMhHiUWlZmdcGlwSqjrwqnpVsjY5iSPdkYBI86_CUii2Yv2oo_zAzbA8MQ",
-  "version": 1
+  "registry_version": 2,
+  "signature": "25zLdHXlgmcczGjwXAa5cVExByiZwoysL-56SqV82jsmhT3aZfXMPJenUcz74Qw3Sw067ClQEJJIDFZumpnx5A",
+  "version": 2
 }
