@@ -10,26 +10,8 @@
       "x": 0
     },
     {
-      "e": "2027-06-30",
-      "h": "00bca48c0dbaf4e2d2b08ce03525ffe16ab13eaf1e9624a94b6c0bef36e63a05",
-      "m": "",
-      "n": 5,
-      "s": "a",
-      "t": "antibody",
-      "x": 0
-    },
-    {
-      "e": "2026-01-01",
-      "h": "0159cdf1099e9952a3b23bcdb1953954cfd02fbbb0d83b568b7c8baabf339e92",
-      "m": "",
-      "n": 5,
-      "s": "a",
-      "t": "complete",
-      "x": 0
-    },
-    {
       "e": "2027-12-13",
-      "h": "019121bd5f439346c6e8204fb0b038fe69ab6f05e7c1c5a21af7a642d0a76cf8",
+      "h": "00bca48c0dbaf4e2d2b08ce03525ffe16ab13eaf1e9624a94b6c0bef36e63a05",
       "m": "",
       "n": 5,
       "s": "r",
@@ -38,16 +20,34 @@
     },
     {
       "e": "2027-06-30",
-      "h": "019594f4741cc9fb61da0238a5059578dd3905e16bd8d20ee5816925d8be4853",
+      "h": "00de63fbf37508824dddee7998d6f024870e5da73f31b1b2a857f6b12be2d2aa",
       "m": "",
       "n": 5,
       "s": "a",
-      "t": "vaccine",
+      "t": "viral-vector",
+      "x": 0
+    },
+    {
+      "e": "2027-06-30",
+      "h": "0159cdf1099e9952a3b23bcdb1953954cfd02fbbb0d83b568b7c8baabf339e92",
+      "m": "",
+      "n": 5,
+      "s": "a",
+      "t": "herbal",
+      "x": 0
+    },
+    {
+      "e": "2027-06-30",
+      "h": "019121bd5f439346c6e8204fb0b038fe69ab6f05e7c1c5a21af7a642d0a76cf8",
+      "m": "",
+      "n": 5,
+      "s": "a",
+      "t": "viral-vector",
       "x": 0
     },
     {
       "e": "2026-01-01",
-      "h": "01a648dac4115517b6b6c50c85bc2525f405bcff78d63f2e0f8fa39a1cf5472f",
+      "h": "019594f4741cc9fb61da0238a5059578dd3905e16bd8d20ee5816925d8be4853",
       "m": "",
       "n": 5,
       "s": "a",
@@ -56,11 +56,20 @@
     },
     {
       "e": "2027-06-30",
-      "h": "01de09b316a78c29485bc29a90bb7024a1516627639b5451aee9f29568d7e307",
+      "h": "01a648dac4115517b6b6c50c85bc2525f405bcff78d63f2e0f8fa39a1cf5472f",
       "m": "",
       "n": 5,
       "s": "a",
-      "t": "antibody",
+      "t": "herbal",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "01de09b316a78c29485bc29a90bb7024a1516627639b5451aee9f29568d7e307",
+      "m": "",
+      "n": 5,
+      "s": "r",
+      "t": "complete",
       "x": 0
     },
     {
@@ -69,16 +78,16 @@
       "m": "",
       "n": 5,
       "s": "a",
-      "t": "peptide",
+      "t": "gene-editing",
       "x": 0
     },
     {
-      "e": "2026-01-01",
+      "e": "2027-06-30",
       "h": "020d841ec3d284129f268e0ff65cf1766309cd44dba50252d5b9178313a362ab",
       "m": "",
       "n": 5,
       "s": "a",
-      "t": "complete",
+      "t": "herbal",
       "x": 0
     },
     {
@@ -87,7 +96,7 @@
       "m": "",
       "n": 5,
       "s": "a",
-      "t": "adc",
+      "t": "vaccine",
       "x": 0
     },
     {
@@ -96,16 +105,16 @@
       "m": "",
       "n": 5,
       "s": "a",
-      "t": "herbal",
+      "t": "exosome",
       "x": 0
     },
     {
-      "e": "2027-06-30",
+      "e": "2027-03-31",
       "h": "02a1727eadbdd676407149bba4825de486b2d101f683e73665fe3e722b53ccc4",
       "m": "",
       "n": 5,
       "s": "a",
-      "t": "nucleic-acid",
+      "t": "herbal",
       "x": 0
     },
     {
@@ -114,25 +123,25 @@
       "m": "",
       "n": 5,
       "s": "a",
-      "t": "viral-vector",
-      "x": 0
-    },
-    {
-      "e": "2026-01-01",
-      "h": "0304d6a491dff2f6a28734cf430a4052baad1dab070fbe5d2a10d30100efa94e",
-      "m": "",
-      "n": 5,
-      "s": "a",
-      "t": "complete",
+      "t": "nucleic-acid",
       "x": 0
     },
     {
       "e": "2027-06-30",
-      "h": "03088e685e506066d91286fbe9183ad1362063fc4219c6321b8ed26d74131348",
+      "h": "0304d6a491dff2f6a28734cf430a4052baad1dab070fbe5d2a10d30100efa94e",
       "m": "",
       "n": 5,
       "s": "a",
-      "t": "antibody",
+      "t": "herbal",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "03088e685e506066d91286fbe9183ad1362063fc4219c6321b8ed26d74131348",
+      "m": "",
+      "n": 5,
+      "s": "r",
+      "t": "complete",
       "x": 0
     },
     {
@@ -141,7 +150,7 @@
       "m": "",
       "n": 5,
       "s": "a",
-      "t": "viral-vector",
+      "t": "nucleic-acid",
       "x": 0
     },
     {
@@ -150,7 +159,7 @@
       "m": "",
       "n": 5,
       "s": "a",
-      "t": "herbal",
+      "t": "exosome",
       "x": 0
     },
     {
@@ -159,7 +168,7 @@
       "m": "",
       "n": 5,
       "s": "a",
-      "t": "gene-editing",
+      "t": "small-molecule",
       "x": 0
     },
     {
@@ -168,7 +177,7 @@
       "m": "",
       "n": 5,
       "s": "a",
-      "t": "exosome",
+      "t": "radiopharmaceutical",
       "x": 0
     },
     {
@@ -177,43 +186,43 @@
       "m": "",
       "n": 5,
       "s": "a",
+      "t": "exosome",
+      "x": 0
+    },
+    {
+      "e": "2027-03-31",
+      "h": "0440afd5a39863cbc61b597ab8b7ad13b20bae67bbebde377e633b8aaa9b8c31",
+      "m": "",
+      "n": 5,
+      "s": "a",
       "t": "herbal",
       "x": 0
     },
     {
       "e": "2027-06-30",
-      "h": "0440afd5a39863cbc61b597ab8b7ad13b20bae67bbebde377e633b8aaa9b8c31",
-      "m": "",
-      "n": 5,
-      "s": "a",
-      "t": "nucleic-acid",
-      "x": 0
-    },
-    {
-      "e": "2026-01-01",
       "h": "04542d2537b39b5fccf49199c669c3d283873d4341cdf5c329b94fa0aaa628ee",
       "m": "",
       "n": 5,
       "s": "a",
-      "t": "complete",
+      "t": "herbal",
       "x": 0
     },
     {
-      "e": "2027-12-13",
+      "e": "2027-06-30",
       "h": "0468f78a6cefd53d238e45ac0ef9e1a16c860abfc7912a8b67c96894e46b2902",
       "m": "",
       "n": 5,
-      "s": "r",
-      "t": "complete",
+      "s": "a",
+      "t": "viral-vector",
       "x": 0
     },
     {
-      "e": "2027-12-13",
+      "e": "2027-06-30",
       "h": "047ff17bc522d47f35a28dc5c72abc5a3be0758425d6554b6822af4127859c7d",
       "m": "",
       "n": 5,
-      "s": "r",
-      "t": "complete",
+      "s": "a",
+      "t": "viral-vector",
       "x": 0
     },
     {
@@ -226,12 +235,12 @@
       "x": 0
     },
     {
-      "e": "2027-06-30",
+      "e": "2027-03-31",
       "h": "0528cfef4a8ed6a596e80abafed3c6aafa4e2bc994e4fb6880efba0293114a91",
       "m": "",
       "n": 5,
       "s": "a",
-      "t": "nucleic-acid",
+      "t": "herbal",
       "x": 0
     },
     {
@@ -240,7 +249,7 @@
       "m": "",
       "n": 5,
       "s": "a",
-      "t": "adc",
+      "t": "vaccine",
       "x": 0
     },
     {
@@ -249,7 +258,7 @@
       "m": "",
       "n": 5,
       "s": "a",
-      "t": "gene-editing",
+      "t": "small-molecule",
       "x": 0
     },
     {
@@ -271,12 +280,12 @@
       "x": 0
     },
     {
-      "e": "2026-01-01",
+      "e": "2027-06-30",
       "h": "05f3a3e15476006a24b2f364e89853e6d38228b36fa733f3be4afbf077a4fc41",
       "m": "",
       "n": 5,
       "s": "a",
-      "t": "complete",
+      "t": "herbal",
       "x": 0
     },
     {
@@ -285,7 +294,7 @@
       "m": "",
       "n": 5,
       "s": "a",
-      "t": "peptide",
+      "t": "gene-editing",
       "x": 0
     },
     {
@@ -298,12 +307,12 @@
       "x": 0
     },
     {
-      "e": "2027-06-30",
+      "e": "2027-03-31",
       "h": "06416b115e516f3d8ddaed476fbdcfe9d37fc0c0168c61ef1e826472f84b2317",
       "m": "",
       "n": 5,
       "s": "a",
-      "t": "nucleic-acid",
+      "t": "herbal",
       "x": 0
     },
     {
@@ -312,7 +321,7 @@
       "m": "",
       "n": 5,
       "s": "a",
-      "t": "adc",
+      "t": "vaccine",
       "x": 0
     },
     {
@@ -321,7 +330,7 @@
       "m": "",
       "n": 5,
       "s": "a",
-      "t": "viral-vector",
+      "t": "nucleic-acid",
       "x": 0
     },
     {
@@ -330,7 +339,7 @@
       "m": "",
       "n": 5,
       "s": "a",
-      "t": "exosome",
+      "t": "radiopharmaceutical",
       "x": 0
     },
     {
@@ -339,7 +348,7 @@
       "m": "",
       "n": 5,
       "s": "a",
-      "t": "viral-vector",
+      "t": "nucleic-acid",
       "x": 0
     },
     {
@@ -348,7 +357,7 @@
       "m": "",
       "n": 5,
       "s": "a",
-      "t": "exosome",
+      "t": "radiopharmaceutical",
       "x": 0
     },
     {
@@ -357,43 +366,34 @@
       "m": "",
       "n": 5,
       "s": "a",
-      "t": "peptide",
-      "x": 0
-    },
-    {
-      "e": "2027-06-30",
-      "h": "07903da5aa09f5e440e71aae6b0b4f6b6c4ca820c1ea586a042c616369a7939b",
-      "m": "",
-      "n": 5,
-      "s": "a",
-      "t": "vaccine",
-      "x": 0
-    },
-    {
-      "e": "2027-06-30",
-      "h": "08400295600ba8179d7ebb9b482512067c768d31eff642fb30781737dc9a03e2",
-      "m": "",
-      "n": 5,
-      "s": "a",
-      "t": "nucleic-acid",
-      "x": 0
-    },
-    {
-      "e": "2027-06-30",
-      "h": "087a949f2061e89d769789b89bf324cf5ffc4ed121aba008420e8b9025389b18",
-      "m": "",
-      "n": 5,
-      "s": "a",
       "t": "gene-editing",
       "x": 0
     },
     {
-      "e": "2027-12-13",
+      "e": "2026-01-01",
+      "h": "07903da5aa09f5e440e71aae6b0b4f6b6c4ca820c1ea586a042c616369a7939b",
+      "m": "",
+      "n": 5,
+      "s": "a",
+      "t": "complete",
+      "x": 0
+    },
+    {
+      "e": "2027-03-31",
+      "h": "08400295600ba8179d7ebb9b482512067c768d31eff642fb30781737dc9a03e2",
+      "m": "",
+      "n": 5,
+      "s": "a",
+      "t": "herbal",
+      "x": 0
+    },
+    {
+      "e": "2027-06-30",
       "h": "08e029c4e9ebc8605c86a61351d3ec1e39b38266db89fa8f680ff5546cf94640",
       "m": "",
       "n": 5,
-      "s": "r",
-      "t": "complete",
+      "s": "a",
+      "t": "viral-vector",
       "x": 0
     },
     {
@@ -411,7 +411,7 @@
       "m": "",
       "n": 5,
       "s": "a",
-      "t": "peptide",
+      "t": "gene-editing",
       "x": 0
     },
     {
@@ -420,16 +420,25 @@
       "m": "",
       "n": 5,
       "s": "a",
-      "t": "peptide",
+      "t": "gene-editing",
       "x": 0
     },
     {
-      "e": "2027-12-13",
+      "e": "2027-06-30",
+      "h": "09ea18ffc0076760aea807cf07c1e70e5d2c678ec5fdc17b144a5435bf57542e",
+      "m": "",
+      "n": 5,
+      "s": "a",
+      "t": "gene-editing",
+      "x": 0
+    },
+    {
+      "e": "2027-06-30",
       "h": "09f56f1a64486b134db2344383e15f964320592ccbd68bf7ec60184b7c2eab5c",
       "m": "",
       "n": 5,
-      "s": "r",
-      "t": "complete",
+      "s": "a",
+      "t": "viral-vector",
       "x": 0
     },
     {
@@ -438,7 +447,7 @@
       "m": "",
       "n": 5,
       "s": "a",
-      "t": "radiopharmaceutical",
+      "t": "protein",
       "x": 0
     },
     {
@@ -447,7 +456,7 @@
       "m": "",
       "n": 5,
       "s": "a",
-      "t": "viral-vector",
+      "t": "nucleic-acid",
       "x": 0
     },
     {
@@ -456,7 +465,7 @@
       "m": "",
       "n": 5,
       "s": "a",
-      "t": "herbal",
+      "t": "exosome",
       "x": 0
     },
     {
@@ -465,7 +474,7 @@
       "m": "",
       "n": 5,
       "s": "a",
-      "t": "exosome",
+      "t": "radiopharmaceutical",
       "x": 0
     },
     {
@@ -474,16 +483,16 @@
       "m": "",
       "n": 5,
       "s": "a",
-      "t": "gene-editing",
+      "t": "small-molecule",
       "x": 0
     },
     {
-      "e": "2027-06-30",
+      "e": "2027-12-13",
       "h": "0baf19c22fee3c646f6320c7ec5988277148930f8f56aac902451cdccedb21d8",
       "m": "",
       "n": 5,
-      "s": "a",
-      "t": "antibody",
+      "s": "r",
+      "t": "complete",
       "x": 0
     },
     {
@@ -492,25 +501,25 @@
       "m": "",
       "n": 5,
       "s": "a",
-      "t": "peptide",
+      "t": "gene-editing",
       "x": 0
     },
     {
-      "e": "2027-06-30",
+      "e": "2027-12-13",
       "h": "0c1cf783ac348aaaf73dd8ec8430f1bb40157c5dc6128846b4ebc56e31b1e817",
       "m": "",
       "n": 5,
-      "s": "a",
-      "t": "antibody",
+      "s": "r",
+      "t": "complete",
       "x": 0
     },
     {
-      "e": "2027-06-30",
+      "e": "2027-12-13",
       "h": "0c3bf9d92e34e48f42d0a0d0fcc4cb4f1b5cdb3fce6597dbd48cf4701933cbbe",
       "m": "",
       "n": 5,
-      "s": "a",
-      "t": "antibody",
+      "s": "r",
+      "t": "complete",
       "x": 0
     },
     {
@@ -519,7 +528,7 @@
       "m": "",
       "n": 5,
       "s": "a",
-      "t": "peptide",
+      "t": "gene-editing",
       "x": 0
     },
     {
@@ -528,16 +537,16 @@
       "m": "",
       "n": 5,
       "s": "a",
-      "t": "adc",
+      "t": "vaccine",
       "x": 0
     },
     {
-      "e": "2027-03-31",
+      "e": "2027-06-30",
       "h": "0ceec098a9219d3dd7a1e2f7d70eab5c5db40fd008842f5291274207ee576048",
       "m": "",
       "n": 5,
       "s": "a",
-      "t": "herbal",
+      "t": "peptide",
       "x": 0
     },
     {
@@ -546,7 +555,7 @@
       "m": "",
       "n": 5,
       "s": "a",
-      "t": "peptide",
+      "t": "gene-editing",
       "x": 0
     },
     {
@@ -555,25 +564,25 @@
       "m": "",
       "n": 5,
       "s": "a",
-      "t": "exosome",
+      "t": "radiopharmaceutical",
       "x": 0
     },
     {
-      "e": "2027-12-13",
+      "e": "2027-06-30",
       "h": "0da0ab9a6e80a0a82fbf629d1267c3324341878dd85ef9368f421bda2c2c35fc",
       "m": "",
       "n": 5,
-      "s": "r",
-      "t": "complete",
+      "s": "a",
+      "t": "viral-vector",
       "x": 0
     },
     {
-      "e": "2027-12-13",
+      "e": "2027-06-30",
       "h": "0dab97061753ba3a73940c9d911e45b2ce37e64ed9d038bd17162919e17d3de5",
       "m": "",
       "n": 5,
-      "s": "r",
-      "t": "complete",
+      "s": "a",
+      "t": "viral-vector",
       "x": 0
     },
     {
@@ -582,7 +591,7 @@
       "m": "",
       "n": 5,
       "s": "a",
-      "t": "herbal",
+      "t": "exosome",
       "x": 0
     },
     {
@@ -591,7 +600,7 @@
       "m": "",
       "n": 5,
       "s": "a",
-      "t": "viral-vector",
+      "t": "nucleic-acid",
       "x": 0
     },
     {
@@ -600,93 +609,21 @@
       "m": "",
       "n": 5,
       "s": "a",
-      "t": "small-molecule",
+      "t": "adc",
       "x": 0
     },
     {
-      "e": "2026-01-01",
+      "e": "2027-06-30",
       "h": "0e1d5665cfd4ad3e6d82d56490d92e0a23e5124bb82a760e5fe41744336820b3",
       "m": "",
       "n": 5,
       "s": "a",
-      "t": "complete",
+      "t": "herbal",
       "x": 0
     },
     {
-      "e": "2027-03-31",
+      "e": "2027-06-30",
       "h": "0e2d5ca20dab2043798c38a28368b73936b4d8b0b275a4316655f3b4e92912d4",
-      "m": "",
-      "n": 5,
-      "s": "a",
-      "t": "herbal",
-      "x": 0
-    },
-    {
-      "e": "2026-01-01",
-      "h": "0e45afb5711659083bfcda82c29fdb3f62c32775cd1a5ea0b168226da0bae20f",
-      "m": "",
-      "n": 5,
-      "s": "a",
-      "t": "complete",
-      "x": 0
-    },
-    {
-      "e": "2027-06-30",
-      "h": "0e4c5336d88ebd6432fc6a1744f068630ed22b48989b0139fc805818ca1e7c97",
-      "m": "",
-      "n": 5,
-      "s": "a",
-      "t": "nucleic-acid",
-      "x": 0
-    },
-    {
-      "e": "2027-06-30",
-      "h": "0eb2dc2f98173e6f475acd8711ba7d42fc4baa50ca10f07de740c92130855206",
-      "m": "",
-      "n": 5,
-      "s": "a",
-      "t": "viral-vector",
-      "x": 0
-    },
-    {
-      "e": "2027-06-30",
-      "h": "0eec19df84449e40544028422fdabb6b14286b1295aeab6ed8c57011baa16bc4",
-      "m": "",
-      "n": 5,
-      "s": "a",
-      "t": "gene-editing",
-      "x": 0
-    },
-    {
-      "e": "2027-06-30",
-      "h": "0ef63e259191e97fa4abba111715cbe5cfa679b368a05e2f87f4bad6cfdc7e2a",
-      "m": "",
-      "n": 5,
-      "s": "a",
-      "t": "vaccine",
-      "x": 0
-    },
-    {
-      "e": "2027-06-30",
-      "h": "0f14931ec16f4c927dd57a05eb76a3f1f3227656d793451e7db8475964b41cd5",
-      "m": "",
-      "n": 5,
-      "s": "a",
-      "t": "gene-editing",
-      "x": 0
-    },
-    {
-      "e": "2027-06-30",
-      "h": "0f3355ea870ccb97bc64b5f53cea120e49241b95694a2e560b402d75eb69c84d",
-      "m": "",
-      "n": 5,
-      "s": "a",
-      "t": "herbal",
-      "x": 0
-    },
-    {
-      "e": "2027-06-30",
-      "h": "0f4594e3dfc856dadbc4df4a4606d80b20b2f7c61207bfa2e228396ccb6e21aa",
       "m": "",
       "n": 5,
       "s": "a",
@@ -695,11 +632,83 @@
     },
     {
       "e": "2027-06-30",
-      "h": "0fd1dd7735199fcb09ff4ae95d5e27af0de7a4c719a448ce5134d1bbce8b5065",
+      "h": "0e45afb5711659083bfcda82c29fdb3f62c32775cd1a5ea0b168226da0bae20f",
       "m": "",
       "n": 5,
       "s": "a",
-      "t": "antibody",
+      "t": "herbal",
+      "x": 0
+    },
+    {
+      "e": "2027-03-31",
+      "h": "0e4c5336d88ebd6432fc6a1744f068630ed22b48989b0139fc805818ca1e7c97",
+      "m": "",
+      "n": 5,
+      "s": "a",
+      "t": "herbal",
+      "x": 0
+    },
+    {
+      "e": "2027-06-30",
+      "h": "0eb2dc2f98173e6f475acd8711ba7d42fc4baa50ca10f07de740c92130855206",
+      "m": "",
+      "n": 5,
+      "s": "a",
+      "t": "nucleic-acid",
+      "x": 0
+    },
+    {
+      "e": "2027-06-30",
+      "h": "0eec19df84449e40544028422fdabb6b14286b1295aeab6ed8c57011baa16bc4",
+      "m": "",
+      "n": 5,
+      "s": "a",
+      "t": "small-molecule",
+      "x": 0
+    },
+    {
+      "e": "2026-01-01",
+      "h": "0ef63e259191e97fa4abba111715cbe5cfa679b368a05e2f87f4bad6cfdc7e2a",
+      "m": "",
+      "n": 5,
+      "s": "a",
+      "t": "complete",
+      "x": 0
+    },
+    {
+      "e": "2027-06-30",
+      "h": "0f14931ec16f4c927dd57a05eb76a3f1f3227656d793451e7db8475964b41cd5",
+      "m": "",
+      "n": 5,
+      "s": "a",
+      "t": "small-molecule",
+      "x": 0
+    },
+    {
+      "e": "2027-06-30",
+      "h": "0f3355ea870ccb97bc64b5f53cea120e49241b95694a2e560b402d75eb69c84d",
+      "m": "",
+      "n": 5,
+      "s": "a",
+      "t": "exosome",
+      "x": 0
+    },
+    {
+      "e": "2027-06-30",
+      "h": "0f4594e3dfc856dadbc4df4a4606d80b20b2f7c61207bfa2e228396ccb6e21aa",
+      "m": "",
+      "n": 5,
+      "s": "a",
+      "t": "gene-editing",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "0fd1dd7735199fcb09ff4ae95d5e27af0de7a4c719a448ce5134d1bbce8b5065",
+      "m": "",
+      "n": 5,
+      "s": "r",
+      "t": "complete",
       "x": 0
     },
     {
@@ -708,7 +717,7 @@
       "m": "",
       "n": 5,
       "s": "a",
-      "t": "viral-vector",
+      "t": "nucleic-acid",
       "x": 0
     }
   ],
@@ -716,7 +725,7 @@
   "key_id": "hcct-qms-registry-2026-12",
   "prefix": "0",
   "product": "qms",
-  "registry_version": 4,
-  "signature": "PDZvZt5GyZJ5l-UNNQnNBiTTmJbEx6l8wWjgO6NVBFwtO4u2HLd7mwm8O641TGr2hiJclGQ1L9GpsCDAjllY5g",
-  "version": 4
+  "registry_version": 5,
+  "signature": "MT8MJnWuJxOZS6o73H8s3sYj5LMUmgIzYMeBo1UKLSBgN9r81BnzKDNLHoTImma22QpV5NhOKf4kpesuXQizrg",
+  "version": 5
 }
