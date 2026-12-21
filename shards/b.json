@@ -37,6 +37,15 @@
       "x": 0
     },
     {
+      "e": "2027-03-31",
+      "h": "b16c16b8b68df9875f04c940f467d7f47df15f2381396be3ac389ca57fe56762",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "complete",
+      "x": 0
+    },
+    {
       "e": "2027-06-30",
       "h": "b1d694a1d87d83fb0d9854ec70dd831bc07bafb23b8876e1f4a4a49f499ca0f7",
       "m": "",
@@ -524,6 +533,15 @@
     },
     {
       "e": "2027-06-30",
+      "h": "bd7e76f6a5a27c25c81dd7dd630eab7c5fa6dc5bea651995bbcc47fbcb786df5",
+      "m": "",
+      "n": 5,
+      "s": "a",
+      "t": "viral-vector",
+      "x": 0
+    },
+    {
+      "e": "2027-06-30",
       "h": "be24694ddb0d4a8a717e0e80761b5ad7874a23b84e52992856992a92eca3246b",
       "m": "",
       "n": 5,
@@ -626,7 +644,7 @@
   "key_id": "hcct-qms-registry-2026-12",
   "prefix": "b",
   "product": "qms",
-  "registry_version": 6,
-  "signature": "Gu8ejE50XKOPosSro4scF5p-5lrdOIOhd2Tv4vdsJoVnnyu_RIjn7_-T1156uKnbTw03DKb-QajLfmOySbpgEg",
-  "version": 6
+  "registry_version": 7,
+  "signature": "MxKeTTWuAcMsoPgPBzbaDK9OJRcKIKMNtGPMBIMRhrdOVzmFDATWc6Qz7vo84SrfCsL0vVNxlzBb6luvxzFpFQ",
+  "version": 7
 }

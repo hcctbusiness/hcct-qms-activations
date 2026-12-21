@@ -20,11 +20,11 @@
     },
     {
       "e": "2027-06-30",
-      "h": "801b786168323fd04313ad8c07efc8c26e4aabad0645e8744e070ff688302877",
+      "h": "8047a27ddd1b7aaee88c201612b8134dadde159fc55bff75cda4df65f55019ec",
       "m": "",
       "n": 5,
       "s": "a",
-      "t": "nucleic-acid",
+      "t": "gene-editing",
       "x": 0
     },
     {
@@ -259,6 +259,15 @@
       "n": 5,
       "s": "a",
       "t": "gene-editing",
+      "x": 0
+    },
+    {
+      "e": "2026-01-01",
+      "h": "87b2cf4b9575c93d263b0b4c9fe66eb5e8b9e419d329327015dc68fa08b05237",
+      "m": "",
+      "n": 5,
+      "s": "a",
+      "t": "complete",
       "x": 0
     },
     {
@@ -563,7 +572,7 @@
   "key_id": "hcct-qms-registry-2026-12",
   "prefix": "8",
   "product": "qms",
-  "registry_version": 6,
-  "signature": "6BRrKfJicyvlBXm7gXjiZiOCDm7qHjhCdSPADs4KWOsjGhM3NZiqkYFURBTQoOf7dzQ89nmNJY9tw3LhGasFQQ",
-  "version": 6
+  "registry_version": 7,
+  "signature": "DpeaOoHX4KgIW4-TKXTZV-gpFIba2b2lUV6X7naVKmsi-6KLN5qzecDzOsD73yG3J6bcu67sw2JDGeAQiRbx4g",
+  "version": 7
 }

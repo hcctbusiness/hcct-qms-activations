@@ -236,15 +236,6 @@
     },
     {
       "e": "2027-06-30",
-      "h": "0528cfef4a8ed6a596e80abafed3c6aafa4e2bc994e4fb6880efba0293114a91",
-      "m": "",
-      "n": 5,
-      "s": "a",
-      "t": "radiopharmaceutical",
-      "x": 0
-    },
-    {
-      "e": "2027-06-30",
       "h": "054b3f6fc103e3294d0f4832e0242db86b1d3957d8ac3bf87b28a8a7d3462bd4",
       "m": "",
       "n": 5,
@@ -277,15 +268,6 @@
       "n": null,
       "s": "a",
       "t": "complete",
-      "x": 0
-    },
-    {
-      "e": "2027-03-31",
-      "h": "05f3a3e15476006a24b2f364e89853e6d38228b36fa733f3be4afbf077a4fc41",
-      "m": "",
-      "n": 5,
-      "s": "a",
-      "t": "herbal",
       "x": 0
     },
     {
@@ -388,11 +370,20 @@
       "x": 0
     },
     {
+      "e": "2027-06-30",
+      "h": "08a2d230871e31ead6a3f59e994b5d3385d0e2120b608d934330d5cb5ba7dcb4",
+      "m": "",
+      "n": 5,
+      "s": "a",
+      "t": "small-molecule",
+      "x": 0
+    },
+    {
       "e": "2027-03-31",
       "h": "08e029c4e9ebc8605c86a61351d3ec1e39b38266db89fa8f680ff5546cf94640",
       "m": "",
       "n": null,
-      "s": "a",
+      "s": "r",
       "t": "complete",
       "x": 0
     },
@@ -716,7 +707,7 @@
   "key_id": "hcct-qms-registry-2026-12",
   "prefix": "0",
   "product": "qms",
-  "registry_version": 6,
-  "signature": "Mxsl7jXCWJnECO3zwkx-zR1bmik9fhczc8mY6eQ9JPZgjVAOXRPbodUTL39nnzHigBCYuVHYyUFc1VSLMPDoyA",
-  "version": 6
+  "registry_version": 7,
+  "signature": "nX0bNFBW0TfIs0S7Z7dyM2Eg-ZRKj9wP05XxkDdIfWUw3h1LHrifdwLw-FtTB1RvWxrwnDlqsULpq31XFzHJtw",
+  "version": 7
 }

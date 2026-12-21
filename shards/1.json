@@ -38,6 +38,15 @@
     },
     {
       "e": "2027-06-30",
+      "h": "119d06e9a7db9a6a327aefda23810cf31bb991610d944ef294d753835900b380",
+      "m": "",
+      "n": 5,
+      "s": "a",
+      "t": "cell-therapy",
+      "x": 0
+    },
+    {
+      "e": "2027-06-30",
       "h": "11b4fc394103fe19db48fd8f9c95711229cd80738b98d79af496bedecb3a77e0",
       "m": "",
       "n": 5,
@@ -241,15 +250,6 @@
       "n": 5,
       "s": "a",
       "t": "viral-vector",
-      "x": 0
-    },
-    {
-      "e": "2027-12-13",
-      "h": "17385d4f656b11172cfcc2b6e68c0742739bbfd8f7ec563ad3e280f217d8768f",
-      "m": "",
-      "n": 5,
-      "s": "r",
-      "t": "complete",
       "x": 0
     },
     {
@@ -524,6 +524,15 @@
     },
     {
       "e": "2027-06-30",
+      "h": "1ce0547475eeb385165034aed9a622a7d6c12ed1c589c7d3bb1850da7f468c54",
+      "m": "",
+      "n": 5,
+      "s": "a",
+      "t": "protein",
+      "x": 0
+    },
+    {
+      "e": "2027-06-30",
       "h": "1d09f92410f32bb18d8f2edf58a08fce184de8da6746bea443f13d81d6ce43d1",
       "m": "",
       "n": 5,
@@ -626,7 +635,7 @@
       "h": "1f605aee2044bc5ae7c70c87a8a370e7edb0f643ca63555e96c10956f80a1f02",
       "m": "",
       "n": 5,
-      "s": "r",
+      "s": "a",
       "t": "gene-editing",
       "x": 0
     },
@@ -662,7 +671,7 @@
   "key_id": "hcct-qms-registry-2026-12",
   "prefix": "1",
   "product": "qms",
-  "registry_version": 6,
-  "signature": "VrRQ0D6w4_wlYPfy7Ay-nWPaO9YjhlnJk6n8U4zjeqd1FDtpXABwiT2K1zkxPagFbOnCHksRNGPk379ZvGyk5A",
-  "version": 6
+  "registry_version": 7,
+  "signature": "g-UZP6EQaTvPR09Xucp4sMJCu_Lb0riS5XZ3NrZYzr5xoaty5jdxWG3shV5NkEqn2wGfjjehFSGhIf0aiBQeKw",
+  "version": 7
 }

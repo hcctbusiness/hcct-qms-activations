@@ -11,15 +11,6 @@
     },
     {
       "e": "2027-06-30",
-      "h": "90bef1b2aa05f0fc7899dfe4175205bac62d83028bdcaf356d7f48ba518dbcbc",
-      "m": "",
-      "n": 5,
-      "s": "a",
-      "t": "small-molecule",
-      "x": 0
-    },
-    {
-      "e": "2027-06-30",
       "h": "90cd217ab5c06bca1f05dde2b794b2ee1250f3c07703df9405d396ad09600be7",
       "m": "",
       "n": 5,
@@ -182,6 +173,15 @@
     },
     {
       "e": "2027-06-30",
+      "h": "95a154c8218b04c726f7f908077ef5e677ae654f0b14b24d449e762fdb7fecc5",
+      "m": "",
+      "n": 5,
+      "s": "a",
+      "t": "peptide",
+      "x": 0
+    },
+    {
+      "e": "2027-06-30",
       "h": "95a99d1460c5213d03cbe7a716412495248b9480541fb97d3eeb187572bddff6",
       "m": "",
       "n": 5,
@@ -232,6 +232,15 @@
       "n": null,
       "s": "a",
       "t": "complete",
+      "x": 0
+    },
+    {
+      "e": "2027-06-30",
+      "h": "9690b7e227d790953fd4789bf011a78fefa4a5d50c7d782f6da4eb01a665bb61",
+      "m": "",
+      "n": 5,
+      "s": "a",
+      "t": "adc",
       "x": 0
     },
     {
@@ -434,15 +443,6 @@
     },
     {
       "e": "2027-06-30",
-      "h": "9d0884ff9a96ed665ab4ddd060596628da4096a6f2f014868cdbf2fbbe8d4b94",
-      "m": "",
-      "n": 5,
-      "s": "a",
-      "t": "peptide",
-      "x": 0
-    },
-    {
-      "e": "2027-06-30",
       "h": "9d0a1cef597f69c495c1e1c2f57cebe003217021d657fc56ecbe6b59f8837de0",
       "m": "",
       "n": 5,
@@ -581,7 +581,7 @@
   "key_id": "hcct-qms-registry-2026-12",
   "prefix": "9",
   "product": "qms",
-  "registry_version": 6,
-  "signature": "0pZn3Cm4QN4fyyuure8mY2Zb9WZBj_QDWgcvXSfB_eU7BzrpeyMA2Iasnjc4kAxuc_zbbg0FczUC9DQDgu0abQ",
-  "version": 6
+  "registry_version": 7,
+  "signature": "44Ahk2x2h_pgrSnRxaVFtJWM4pMDz0VmoHkWpfbyYW1zRFr-qdz8fGyOTphh2j7rBroMJYABBe28OkCzwEd3gA",
+  "version": 7
 }

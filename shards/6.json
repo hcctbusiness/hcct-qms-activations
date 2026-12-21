@@ -32,7 +32,7 @@
       "h": "61cc4772b06ae10433e3869649ba16d755e5052376de52ad11091852db39e1a8",
       "m": "",
       "n": 5,
-      "s": "a",
+      "s": "r",
       "t": "viral-vector",
       "x": 0
     },
@@ -212,7 +212,7 @@
       "h": "65b8c32ae1e5cf2c527e11057f19b7f133a24ba0d5ecf589e5cd4309395e923a",
       "m": "",
       "n": null,
-      "s": "a",
+      "s": "r",
       "t": "complete",
       "x": 0
     },
@@ -464,7 +464,7 @@
       "h": "6ccf966dab8a07a4c302ffed4214999a98af0fe2171578a9701709dacd23bb29",
       "m": "",
       "n": 5,
-      "s": "r",
+      "s": "a",
       "t": "gene-editing",
       "x": 0
     },
@@ -545,7 +545,7 @@
   "key_id": "hcct-qms-registry-2026-12",
   "prefix": "6",
   "product": "qms",
-  "registry_version": 6,
-  "signature": "BpZyaDhFP4tu8MInlCsqLbdI1cIHMbuN_WhX7GJCe80E3lH2-FJGrS71lPqibxTLkChz_xnixNvKjFPOAe3fsg",
-  "version": 6
+  "registry_version": 7,
+  "signature": "5zPtD1POyv5YGHtBSkx_8pabFLtisKNj4v7LBcq8fndum64QIClD3wq1pfhtafRjMZO7UymH3untJKfLF3dbfA",
+  "version": 7
 }

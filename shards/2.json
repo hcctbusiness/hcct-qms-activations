@@ -128,15 +128,6 @@
     },
     {
       "e": "2027-06-30",
-      "h": "23f89412f822ce2beb4e4b467897aefa1f28d5b3fe8f6ed333ed3d6c1f87a03b",
-      "m": "",
-      "n": 5,
-      "s": "a",
-      "t": "vaccine",
-      "x": 0
-    },
-    {
-      "e": "2027-06-30",
       "h": "242a4e1dd0a1d16659731d4c4052ba762d7cf02e13a7951598441b1ee72b8e56",
       "m": "",
       "n": 5,
@@ -253,6 +244,15 @@
       "x": 0
     },
     {
+      "e": "2026-01-01",
+      "h": "26db986e630229aef1ca54379f7d082998f0a0a0c95e6e631725641f809aaf7b",
+      "m": "",
+      "n": 5,
+      "s": "a",
+      "t": "complete",
+      "x": 0
+    },
+    {
       "e": "2027-06-30",
       "h": "26ef82d40ef9ee057f70b4d78de7d24e9788b163274963d54ce7d9a9b28fe14c",
       "m": "",
@@ -308,15 +308,6 @@
     },
     {
       "e": "2027-06-30",
-      "h": "27f79eb8b08f1d3d9207630dc4d1ddab89a0a844b69811d164933d9fbc91f9ef",
-      "m": "",
-      "n": 5,
-      "s": "a",
-      "t": "gene-editing",
-      "x": 0
-    },
-    {
-      "e": "2027-06-30",
       "h": "28447a21beb178b4307ad45b4d901417665da10cef1426c9d825cebb044c62f5",
       "m": "",
       "n": 5,
@@ -338,7 +329,7 @@
       "h": "29815330817b22a9d62cdc880e867facbdeb978fb32376a75c9a73ca53c553d3",
       "m": "",
       "n": 5,
-      "s": "a",
+      "s": "r",
       "t": "viral-vector",
       "x": 0
     },
@@ -464,7 +455,7 @@
       "h": "2c89b15d690108c2571fde7c359cb1ee0e89762265187b3b18669ccff7bf54bf",
       "m": "",
       "n": 5,
-      "s": "r",
+      "s": "a",
       "t": "radiopharmaceutical",
       "x": 0
     },
@@ -572,7 +563,7 @@
   "key_id": "hcct-qms-registry-2026-12",
   "prefix": "2",
   "product": "qms",
-  "registry_version": 6,
-  "signature": "dJkXDbSW3GDhY7LfC7XsFjLB4rl6oDttW61wu8D3lvQsa8Xsc-KzEQ-bBwBx3UXzMENni78pEgpgenrJcz4tmA",
-  "version": 6
+  "registry_version": 7,
+  "signature": "mt0KRG6yNV1QzCS2GOx57AHKU-kbVyC1RHk8CUH8fo5TI8jlWp2VjMKvatXVIBVINzyv-CDYMFn3BJiZOsazLw",
+  "version": 7
 }

@@ -137,15 +137,6 @@
     },
     {
       "e": "2027-06-30",
-      "h": "a4b3834737f59509bfcff56f495472f6727a7940c6483fdac510fa13889a9219",
-      "m": "",
-      "n": 5,
-      "s": "a",
-      "t": "nucleic-acid",
-      "x": 0
-    },
-    {
-      "e": "2027-06-30",
       "h": "a5393df5b2e1e0cd618d8bda7e69966c2361d14645bbc1dc21b49e1173f3077b",
       "m": "",
       "n": 5,
@@ -167,7 +158,7 @@
       "h": "a5b1f80a76c6df529b0ef07d9f389bd52a06f5fb7e9647a12b744aa29d180600",
       "m": "",
       "n": 5,
-      "s": "a",
+      "s": "r",
       "t": "herbal",
       "x": 0
     },
@@ -223,6 +214,15 @@
       "n": 5,
       "s": "r",
       "t": "complete",
+      "x": 0
+    },
+    {
+      "e": "2027-06-30",
+      "h": "a74e49ea364fa9ed9aa0ebde3a6890f6f197a7e077b69ebc9cfcd0e7f96265c6",
+      "m": "",
+      "n": 5,
+      "s": "a",
+      "t": "gene-editing",
       "x": 0
     },
     {
@@ -398,6 +398,15 @@
     },
     {
       "e": "2027-06-30",
+      "h": "ab2b17ea483eb0f49b0be9ac30aba75d1d98e73cc5a13e729ce747ec26af1fe4",
+      "m": "",
+      "n": 5,
+      "s": "a",
+      "t": "collagen",
+      "x": 0
+    },
+    {
+      "e": "2027-06-30",
       "h": "ab401fea003a096717430978723b889a2faf4734fc64414e2d9807eefd902d22",
       "m": "",
       "n": 5,
@@ -518,7 +527,7 @@
       "h": "ad9a8db1f5656915432561c10f6f8b140d3cd8a36d5e2a9351a1ad6ecda3fc47",
       "m": "",
       "n": 5,
-      "s": "r",
+      "s": "a",
       "t": "herbal",
       "x": 0
     },
@@ -635,7 +644,7 @@
   "key_id": "hcct-qms-registry-2026-12",
   "prefix": "a",
   "product": "qms",
-  "registry_version": 6,
-  "signature": "58jv9LUPOv-DNcIjlfN_4LldOJDDJvP25E2cm4FWOK4lytgnw4t_hWE3wGH4CvN3IQkY9yU0FlaibkJndGfwPw",
-  "version": 6
+  "registry_version": 7,
+  "signature": "zAhf_Fio8w2yKs773H5s3sWRN2eOhkSb-fHdx3hBnTIcYsSJeFEfoMbkD5XhfM-VPgZZjqzm6CcyUaPM9qxaqg",
+  "version": 7
 }

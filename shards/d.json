@@ -128,6 +128,15 @@
     },
     {
       "e": "2027-06-30",
+      "h": "d42dec323edf10a58ee8a823b380968dfa74c68556aed34decf01e544f18888e",
+      "m": "",
+      "n": 5,
+      "s": "a",
+      "t": "antibody",
+      "x": 0
+    },
+    {
+      "e": "2027-06-30",
       "h": "d4a1521e0e478881a85f44bd18232ce4c75e0922cd0c750ce970c64017567984",
       "m": "",
       "n": 5,
@@ -185,7 +194,7 @@
       "h": "d5e89df9ee71f4d6edba8b0399f1ea9aad9cd4ba301f64521e7242fa08f48ff8",
       "m": "",
       "n": 5,
-      "s": "r",
+      "s": "a",
       "t": "radiopharmaceutical",
       "x": 0
     },
@@ -290,15 +299,6 @@
     },
     {
       "e": "2027-06-30",
-      "h": "d8513037ee152dcfbf1cd2705b758e7563684fa9aec25d35eacdcd447c3b8af5",
-      "m": "",
-      "n": 5,
-      "s": "a",
-      "t": "gene-editing",
-      "x": 0
-    },
-    {
-      "e": "2027-06-30",
       "h": "d85bb75d8690ed140538ea6841eb3659d177a06d9206a92f96b11916bd1d7406",
       "m": "",
       "n": 5,
@@ -380,11 +380,11 @@
     },
     {
       "e": "2027-06-30",
-      "h": "d9a43674fa5e44764606ed660b30d9ffd61f6df27afd190d48cb4057440bb24a",
+      "h": "d996effea518869f40c47b502e3920f74a83605b56b68751293b629fbc73e780",
       "m": "",
       "n": 5,
       "s": "a",
-      "t": "herbal",
+      "t": "exosome",
       "x": 0
     },
     {
@@ -545,7 +545,7 @@
   "key_id": "hcct-qms-registry-2026-12",
   "prefix": "d",
   "product": "qms",
-  "registry_version": 6,
-  "signature": "TPX5PvqRYhTE1PTIAAejOyf3yXVn4SkpknWjVbr_heRF3UHhoqBB0Y6TBaycxuXNfm2uKd7f7wF5aEQgzfZXkw",
-  "version": 6
+  "registry_version": 7,
+  "signature": "oQwiksuVuqgYJqVDgGYowoxMYMOMBO6sMhToZLAA-HIAeet4Ozpe5WatwFbNxn26FcI5FGjJP652UmmNXx4niA",
+  "version": 7
 }

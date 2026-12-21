@@ -92,15 +92,6 @@
     },
     {
       "e": "2027-06-30",
-      "h": "411381dc957a0feb23721336493474f38ea43e76d331ddab6e3915b04f97b0a8",
-      "m": "",
-      "n": 5,
-      "s": "a",
-      "t": "nucleic-acid",
-      "x": 0
-    },
-    {
-      "e": "2027-06-30",
       "h": "4147bdfc24b7f098d3ad5fcefb5429e9633ca84570de5c0e4a2c7c542a66cdba",
       "m": "",
       "n": 5,
@@ -137,7 +128,25 @@
     },
     {
       "e": "2027-06-30",
+      "h": "424c78b2fc03098b9cf5314a2ed008620cccf08057eaa7b69c4a7a821d903c65",
+      "m": "",
+      "n": 5,
+      "s": "a",
+      "t": "small-molecule",
+      "x": 0
+    },
+    {
+      "e": "2027-06-30",
       "h": "425f5c89822e666da780aa3eea816f2e0be9f4227ee1aecb72de3c7aedd017c3",
+      "m": "",
+      "n": 5,
+      "s": "a",
+      "t": "herbal",
+      "x": 0
+    },
+    {
+      "e": "2027-03-31",
+      "h": "42982336550fff8ce71b97cf65a49d2126005846fadcc77ec39616de43ffd731",
       "m": "",
       "n": 5,
       "s": "a",
@@ -340,6 +349,15 @@
       "n": 5,
       "s": "a",
       "t": "vaccine",
+      "x": 0
+    },
+    {
+      "e": "2027-06-30",
+      "h": "46a3f679cfa982a773252e3cd037ddc912616c529771522615bcefa64cf12eb2",
+      "m": "",
+      "n": 5,
+      "s": "a",
+      "t": "peptide",
       "x": 0
     },
     {
@@ -596,6 +614,15 @@
     },
     {
       "e": "2027-06-30",
+      "h": "4d4fcf3f73955ea71c4f38cc21c42ca5779771aeb14b679998145e5366e00ebb",
+      "m": "",
+      "n": 5,
+      "s": "a",
+      "t": "nucleic-acid",
+      "x": 0
+    },
+    {
+      "e": "2027-06-30",
       "h": "4d7455a519f62b3a8d229a2da09bfa0faa55e04961a52d1626c3d98ac076378c",
       "m": "",
       "n": 5,
@@ -608,7 +635,7 @@
       "h": "4d8709095d25f0305f210b57479f40e5bd7779d0df1804c90a2edc5cd86adeea",
       "m": "",
       "n": 5,
-      "s": "a",
+      "s": "r",
       "t": "small-molecule",
       "x": 0
     },
@@ -689,7 +716,7 @@
   "key_id": "hcct-qms-registry-2026-12",
   "prefix": "4",
   "product": "qms",
-  "registry_version": 6,
-  "signature": "Q1uKCfWItcmejxknp1oWIKWo3Y6Yb5TaYAIigcWwbq9RnuQCrWvRQOJl6c0xhgHrE9w3IGUCArsPZvb-TPiR_A",
-  "version": 6
+  "registry_version": 7,
+  "signature": "QYGEhWRs_0DbUVXwveMw_Xu-80Oo_guPF2uQ0swLhH83rAAgaXw3ENzLwrSG8HTDhRTfzqDVc_UB5ML-l2yaDA",
+  "version": 7
 }

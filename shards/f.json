@@ -317,15 +317,6 @@
     },
     {
       "e": "2027-06-30",
-      "h": "f95d32b23ba2155e9bd44e3770f2de5298c31874abaf20410f68495a0f057909",
-      "m": "",
-      "n": 5,
-      "s": "a",
-      "t": "viral-vector",
-      "x": 0
-    },
-    {
-      "e": "2027-06-30",
       "h": "f99f328ff2ea13bdcbe473923a4366958e9673ad53cd93c1f3d7d49f310e8603",
       "m": "",
       "n": 5,
@@ -379,12 +370,12 @@
       "x": 0
     },
     {
-      "e": "2027-06-30",
-      "h": "faca328fafc0c4271024cb2e1a7cc6d062b60d3e540f7c14226668c467daca65",
+      "e": "2027-03-31",
+      "h": "fa926e107ef6aef6938688127e7541225cc0bb7ce0ef38d152aa007bbdc3d11e",
       "m": "",
-      "n": 5,
+      "n": null,
       "s": "a",
-      "t": "protein",
+      "t": "complete",
       "x": 0
     },
     {
@@ -590,7 +581,7 @@
   "key_id": "hcct-qms-registry-2026-12",
   "prefix": "f",
   "product": "qms",
-  "registry_version": 6,
-  "signature": "65680unofs2PVnQ5h_l5s9g6xwlPJqPS4scfrL-9RhBx0CgW2eTFVxdJZKCdi3-R2y-jFCSLc24XZ3KNHCoA0Q",
-  "version": 6
+  "registry_version": 7,
+  "signature": "AcXwLYhCEiBV9M6ZgcDRwOupwbK2wQh5OSNoq2WWObZxsUqkcFlNfJsMvxlC-zKAmFV9bHSfEz18Mtf9SgLKtQ",
+  "version": 7
 }

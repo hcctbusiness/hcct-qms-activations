@@ -38,15 +38,6 @@
     },
     {
       "e": "2027-06-30",
-      "h": "e1d4c882a7ff4cf6181f3272cb746b8cba0b4c0ba442e7ea6846df0c2a34dbc9",
-      "m": "",
-      "n": 5,
-      "s": "a",
-      "t": "collagen",
-      "x": 0
-    },
-    {
-      "e": "2027-06-30",
       "h": "e213c4b9615997b9ac9f4fb4a6ae82b308a339dd493f2dc6867b7ae215843788",
       "m": "",
       "n": 5,
@@ -142,15 +133,6 @@
       "n": 5,
       "s": "a",
       "t": "exosome",
-      "x": 0
-    },
-    {
-      "e": "2027-12-13",
-      "h": "e5fbe5ca0251473cd9b34825c21ae99b9d15707c43b842ac7257d6b531c8f32c",
-      "m": "",
-      "n": 5,
-      "s": "r",
-      "t": "complete",
       "x": 0
     },
     {
@@ -443,29 +425,11 @@
     },
     {
       "e": "2027-06-30",
-      "h": "eeac67d0fbe44a7e7c4779b67d8305400b6ee9d5c1385072bdda4fb896488f35",
-      "m": "",
-      "n": 5,
-      "s": "a",
-      "t": "viral-vector",
-      "x": 0
-    },
-    {
-      "e": "2027-06-30",
       "h": "ef2fc68b83862f289887267505c3c38af51cd7dbc01e199a5f340396f7f91d67",
       "m": "",
       "n": 5,
       "s": "a",
       "t": "collagen",
-      "x": 0
-    },
-    {
-      "e": "2027-06-30",
-      "h": "efb83b8426e4ed835b3f72749b5a5da0b6f06e3ddf1a52f1d059103e43c53838",
-      "m": "",
-      "n": 5,
-      "s": "a",
-      "t": "nucleic-acid",
       "x": 0
     }
   ],
@@ -473,7 +437,7 @@
   "key_id": "hcct-qms-registry-2026-12",
   "prefix": "e",
   "product": "qms",
-  "registry_version": 6,
-  "signature": "_zOcls5ncDJDwzBm9eb3YZWIV60iyyYv_JO0lxPLWwBMyDqDilxoiMut_fbTCBvSC8JB9fDMCAfgnym7J6vHQA",
-  "version": 6
+  "registry_version": 7,
+  "signature": "cLIrbaxDd7kxEoMl1lWTXBdbE3D6Hk_WjCFiwC5ovf16ZaKwjAWq5BUqE7m31kRBFdA-91LEyDeFRqM94UoLWw",
+  "version": 7
 }

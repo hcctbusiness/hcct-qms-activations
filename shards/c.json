@@ -173,11 +173,11 @@
     },
     {
       "e": "2027-06-30",
-      "h": "c4befa82d28381d002d746234bb3667cca8b1694b7443b6704ab095ceb574e74",
+      "h": "c4ce97a013a0b0fa74e4a94951c8429b8a3535564c594dc910b08584c412c01c",
       "m": "",
       "n": 5,
       "s": "a",
-      "t": "protein",
+      "t": "small-molecule",
       "x": 0
     },
     {
@@ -284,7 +284,7 @@
       "h": "c7aa32a9b2c7f18b9c7ca07c5285af4edcd6a358f94d2e8a0cdf5eee2b10eaaa",
       "m": "",
       "n": 5,
-      "s": "r",
+      "s": "a",
       "t": "viral-vector",
       "x": 0
     },
@@ -419,7 +419,7 @@
       "h": "cbe412245734434fca9bc1f6cfa2d90f192303d978fb35254a3450405a11626b",
       "m": "",
       "n": 5,
-      "s": "a",
+      "s": "r",
       "t": "exosome",
       "x": 0
     },
@@ -446,7 +446,7 @@
       "h": "cceaee9a359237e8c72c93eb1777025c90c1ba0ecf5513e51e64f0f81076b168",
       "m": "",
       "n": 5,
-      "s": "a",
+      "s": "r",
       "t": "complete",
       "x": 0
     },
@@ -545,7 +545,7 @@
   "key_id": "hcct-qms-registry-2026-12",
   "prefix": "c",
   "product": "qms",
-  "registry_version": 6,
-  "signature": "DiC18MebvRjnHbAHGLsABPSuCzIrGzXph0hO4UkteJYLkRys4lhLu4edWziO8wqmUpBH0tVqQQw6SRusOpnM2w",
-  "version": 6
+  "registry_version": 7,
+  "signature": "Q30VIUwGzNGCXDGib_5gJe6WQOA7PGfZw7jUYP7H3cJt_QqGHJmdcutU0r1T4v6NcQaeKygVyA5LhcKuxjZ4xQ",
+  "version": 7
 }

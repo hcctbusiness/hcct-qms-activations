@@ -185,7 +185,7 @@
       "h": "35723098124939e4e1a51735880ac1e810b08abc97e4b56fa40df8eccd770f95",
       "m": "",
       "n": 5,
-      "s": "a",
+      "s": "r",
       "t": "protein",
       "x": 0
     },
@@ -365,7 +365,7 @@
       "h": "3bd69ffa4d7efff9180e7ece0c4a9fafcb9258958f6b208d2ef5d7a20af909e2",
       "m": "",
       "n": 5,
-      "s": "r",
+      "s": "a",
       "t": "protein",
       "x": 0
     },
@@ -509,7 +509,7 @@
   "key_id": "hcct-qms-registry-2026-12",
   "prefix": "3",
   "product": "qms",
-  "registry_version": 6,
-  "signature": "XHvceGAvhAxl-xuFDM91vz0yOexyuQfArPwYdXEmdWonxf6MOdBl9fRijwkcQRWkUFLZNUTaL8xs4rfo1U7CsQ",
-  "version": 6
+  "registry_version": 7,
+  "signature": "Xrv1a3ziInSzUgvVoCtKoI5bxZe4WIT9ZB3Nz0zFr5k-u0Hn8wvYm32ouarCH4d_3HXQlvClzYMoUvhluL7TjA",
+  "version": 7
 }

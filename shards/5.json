@@ -5,7 +5,7 @@
       "h": "50079c6af9ef90d2cd5b3fe8fef04bf8ef63b9ca4a612cddd9fa316f7a809cd1",
       "m": "",
       "n": 5,
-      "s": "r",
+      "s": "a",
       "t": "complete",
       "x": 0
     },
@@ -194,7 +194,7 @@
       "h": "55398f701761631a522a7345ffbe8f5dd8698a95327a59fc82fff0d43ad2e6d4",
       "m": "",
       "n": 5,
-      "s": "a",
+      "s": "r",
       "t": "radiopharmaceutical",
       "x": 0
     },
@@ -461,15 +461,6 @@
     },
     {
       "e": "2027-06-30",
-      "h": "5f5b975dd92beee7199af1dfe7ebecfd6dede5d5fe2fe75a9d18e821b4e5e950",
-      "m": "",
-      "n": 5,
-      "s": "a",
-      "t": "exosome",
-      "x": 0
-    },
-    {
-      "e": "2027-06-30",
       "h": "5f7b6288a669a805e590c3d751cad4d50ead06f1f0ded7a33b242240918ca3a8",
       "m": "",
       "n": 5,
@@ -518,7 +509,7 @@
   "key_id": "hcct-qms-registry-2026-12",
   "prefix": "5",
   "product": "qms",
-  "registry_version": 6,
-  "signature": "_lU1q1ucxceKU1aqh_y0CTGYA6yMNV0EMu07jicFyOdo1KzeCiFsrX6up1wVBC5DcSEQWBMBgy4bybbFFjhZ0g",
-  "version": 6
+  "registry_version": 7,
+  "signature": "s_sUX52hQFSmhyq2wEvxzhuxQeBMY3NoRUg3RM6aoWp5N85RqNDpWqWc11bwUEZhF_o5O22-AikgGSyFaWt2vw",
+  "version": 7
 }

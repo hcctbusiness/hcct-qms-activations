@@ -55,15 +55,6 @@
       "x": 0
     },
     {
-      "e": "2027-06-30",
-      "h": "71de0429127f0a7d36d684ace4365ced8e08466994354538977122d72adda03f",
-      "m": "",
-      "n": 5,
-      "s": "a",
-      "t": "peptide",
-      "x": 0
-    },
-    {
       "e": "2027-03-31",
       "h": "726cd685a215f1c2dfca5262979692328f4e728be02565791a1df4b085c6119e",
       "m": "",
@@ -124,6 +115,15 @@
       "n": 5,
       "s": "a",
       "t": "nucleic-acid",
+      "x": 0
+    },
+    {
+      "e": "2027-03-31",
+      "h": "74bf0d229012e84f4a19b74419b0508537676065e53220b3edf6ee32c2ad7419",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "complete",
       "x": 0
     },
     {
@@ -527,7 +527,7 @@
   "key_id": "hcct-qms-registry-2026-12",
   "prefix": "7",
   "product": "qms",
-  "registry_version": 6,
-  "signature": "8g7No25Ki_n3Qc29N9lXVctBGeqo1HG2E5RGjbHA0ld2CB5XCZrmk-RDaxT-7KAnOqot5MKgwIbuGYl1RWUnyw",
-  "version": 6
+  "registry_version": 7,
+  "signature": "pStVDU1oGpyNWRt8MhMIxrNOMEkySrQRSOfb0MVSe3pMoVTdmJfxcbl8cCwAZfIIcSPbM9F5rFyINnUdi8FRNQ",
+  "version": 7
 }
