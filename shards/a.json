@@ -158,7 +158,7 @@
       "h": "a5b1f80a76c6df529b0ef07d9f389bd52a06f5fb7e9647a12b744aa29d180600",
       "m": "",
       "n": 5,
-      "s": "r",
+      "s": "a",
       "t": "herbal",
       "x": 0
     },
@@ -331,6 +331,15 @@
       "n": 5,
       "s": "a",
       "t": "peptide",
+      "x": 0
+    },
+    {
+      "e": "2027-06-30",
+      "h": "a8a57c87b4212794517ae173968774f49603dfe8f71edf1bda8b5c71d1678b6c",
+      "m": "",
+      "n": 5,
+      "s": "a",
+      "t": "antibody",
       "x": 0
     },
     {
@@ -644,7 +653,7 @@
   "key_id": "hcct-qms-registry-2026-12",
   "prefix": "a",
   "product": "qms",
-  "registry_version": 7,
-  "signature": "zAhf_Fio8w2yKs773H5s3sWRN2eOhkSb-fHdx3hBnTIcYsSJeFEfoMbkD5XhfM-VPgZZjqzm6CcyUaPM9qxaqg",
-  "version": 7
+  "registry_version": 8,
+  "signature": "ti-5eAqgEHETtWhRL5POyJvJTDvlba3uKiQ52QDgEZt7Itjkf6boDCO6K84kDQJuLaWMIPEFI8Py_iNs3b0vXQ",
+  "version": 8
 }

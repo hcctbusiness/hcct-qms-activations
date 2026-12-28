@@ -191,6 +191,15 @@
     },
     {
       "e": "2027-06-30",
+      "h": "b519127c2d41739d5795c37dbb3e658ea2430686caa8419c41c8568c5d2702a1",
+      "m": "",
+      "n": 5,
+      "s": "a",
+      "t": "small-molecule",
+      "x": 0
+    },
+    {
+      "e": "2027-06-30",
       "h": "b5328d0b6c3f049876ca497a0aaf6859665e4fa10c329ce49be0b1dd06ebaf36",
       "m": "",
       "n": 5,
@@ -343,6 +352,15 @@
       "x": 0
     },
     {
+      "e": "2026-01-01",
+      "h": "b824445313c39a62a8d8e6d18b8f4c0a2bd7c29bea14f539075a9e5ef81b831d",
+      "m": "",
+      "n": 5,
+      "s": "a",
+      "t": "complete",
+      "x": 0
+    },
+    {
       "e": "2027-06-30",
       "h": "b84379d2b777612a6d9fddd1a4f7270ad5827989d1a8d18c1185d5a4c78914b9",
       "m": "",
@@ -365,7 +383,7 @@
       "h": "b8be1383efab31e0e4804df32dc7915b4f962620364a60d84b80e1470f22ea93",
       "m": "",
       "n": 5,
-      "s": "a",
+      "s": "r",
       "t": "gene-editing",
       "x": 0
     },
@@ -568,15 +586,6 @@
       "x": 0
     },
     {
-      "e": "2026-01-01",
-      "h": "be9ce8db4aaa059d3d80d8cf03c09fa41bbd9062642ec70105790070c1c4a1bd",
-      "m": "",
-      "n": 5,
-      "s": "a",
-      "t": "complete",
-      "x": 0
-    },
-    {
       "e": "2027-12-13",
       "h": "beb8f49d43fe9eff9b9451990ca3fc4d5eae380a7106b9d049a1c76e69892489",
       "m": "",
@@ -644,7 +653,7 @@
   "key_id": "hcct-qms-registry-2026-12",
   "prefix": "b",
   "product": "qms",
-  "registry_version": 7,
-  "signature": "MxKeTTWuAcMsoPgPBzbaDK9OJRcKIKMNtGPMBIMRhrdOVzmFDATWc6Qz7vo84SrfCsL0vVNxlzBb6luvxzFpFQ",
-  "version": 7
+  "registry_version": 8,
+  "signature": "OAdJhO3cp3137GHDQkbC5F0Jm-xjEcTsiCyFoGjmQw1Zg1LaW17RBZqA5ZTUO_e3xLKwQza7d6xcyX5wuM-kRw",
+  "version": 8
 }

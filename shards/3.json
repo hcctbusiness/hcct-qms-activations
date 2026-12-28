@@ -185,8 +185,17 @@
       "h": "35723098124939e4e1a51735880ac1e810b08abc97e4b56fa40df8eccd770f95",
       "m": "",
       "n": 5,
-      "s": "r",
+      "s": "a",
       "t": "protein",
+      "x": 0
+    },
+    {
+      "e": "2027-12-13",
+      "h": "35a313404ea17e1705acb78acc9c28f9a074fa11b6c31a4fc338c68e098db4b4",
+      "m": "",
+      "n": 5,
+      "s": "r",
+      "t": "complete",
       "x": 0
     },
     {
@@ -241,6 +250,15 @@
       "n": 5,
       "s": "a",
       "t": "exosome",
+      "x": 0
+    },
+    {
+      "e": "2027-06-30",
+      "h": "39b8c1c18d8f5f3f2ac94ebd9245ca6da915f53919432bca2e8be8c83496ed90",
+      "m": "",
+      "n": 5,
+      "s": "a",
+      "t": "gene-editing",
       "x": 0
     },
     {
@@ -509,7 +527,7 @@
   "key_id": "hcct-qms-registry-2026-12",
   "prefix": "3",
   "product": "qms",
-  "registry_version": 7,
-  "signature": "Xrv1a3ziInSzUgvVoCtKoI5bxZe4WIT9ZB3Nz0zFr5k-u0Hn8wvYm32ouarCH4d_3HXQlvClzYMoUvhluL7TjA",
-  "version": 7
+  "registry_version": 8,
+  "signature": "ikm6WmDPvTVaB1XTe0qtTmsUYiBl0IB0GhtLOvj7Cekovl6WgYCfqvs_mPZzryfLN4J0F32h_3l7y_Qkt1wCVQ",
+  "version": 8
 }

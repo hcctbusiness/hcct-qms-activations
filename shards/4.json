@@ -590,7 +590,7 @@
       "h": "4c693cbbe56cff3a3c697b4b13b375dc1da5e45b00e96febff8d2c54c77b620a",
       "m": "",
       "n": 5,
-      "s": "a",
+      "s": "r",
       "t": "complete",
       "x": 0
     },
@@ -635,7 +635,7 @@
       "h": "4d8709095d25f0305f210b57479f40e5bd7779d0df1804c90a2edc5cd86adeea",
       "m": "",
       "n": 5,
-      "s": "r",
+      "s": "a",
       "t": "small-molecule",
       "x": 0
     },
@@ -694,15 +694,6 @@
       "x": 0
     },
     {
-      "e": "2027-12-13",
-      "h": "4fc475862b11c8a6aa361c81b964d6ea0c4d9fcdfc300cc4f5437cf9b55171ff",
-      "m": "",
-      "n": 5,
-      "s": "r",
-      "t": "complete",
-      "x": 0
-    },
-    {
       "e": "2027-06-30",
       "h": "4ff1f3f15f63e57ddf368887e1f5ee2292976e2917664eefcb9eb744bc45a7ab",
       "m": "",
@@ -716,7 +707,7 @@
   "key_id": "hcct-qms-registry-2026-12",
   "prefix": "4",
   "product": "qms",
-  "registry_version": 7,
-  "signature": "QYGEhWRs_0DbUVXwveMw_Xu-80Oo_guPF2uQ0swLhH83rAAgaXw3ENzLwrSG8HTDhRTfzqDVc_UB5ML-l2yaDA",
-  "version": 7
+  "registry_version": 8,
+  "signature": "DiaKmlEOSJHKSDEZ9HP3zWQPy1mizBOgVH-_BQpi0eg0GVkfLVmWT4XmMPRc7FoleMDt6sZsrahTqMcu4u0b_Q",
+  "version": 8
 }

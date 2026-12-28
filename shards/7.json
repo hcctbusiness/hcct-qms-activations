@@ -527,7 +527,7 @@
   "key_id": "hcct-qms-registry-2026-12",
   "prefix": "7",
   "product": "qms",
-  "registry_version": 7,
-  "signature": "pStVDU1oGpyNWRt8MhMIxrNOMEkySrQRSOfb0MVSe3pMoVTdmJfxcbl8cCwAZfIIcSPbM9F5rFyINnUdi8FRNQ",
-  "version": 7
+  "registry_version": 8,
+  "signature": "-BIDs2hyb5qtLZP2upWHgDdj517N0lsbF3RAb3jRc3pupsGbGTQ4N56HSikZq1pGnCB-j5qsUMdGIW_aVMMPYw",
+  "version": 8
 }

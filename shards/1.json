@@ -487,15 +487,6 @@
       "x": 0
     },
     {
-      "e": "2026-01-01",
-      "h": "1c180c547ab0fadc47c780661d1d60280cc03c345f1d04a0b3c752ecaf19c845",
-      "m": "",
-      "n": 5,
-      "s": "a",
-      "t": "complete",
-      "x": 0
-    },
-    {
       "e": "2027-06-30",
       "h": "1c831157de69a9bc94de33f374cd8f76764d2d49593bbc0659414dca5e4ee3ad",
       "m": "",
@@ -671,7 +662,7 @@
   "key_id": "hcct-qms-registry-2026-12",
   "prefix": "1",
   "product": "qms",
-  "registry_version": 7,
-  "signature": "g-UZP6EQaTvPR09Xucp4sMJCu_Lb0riS5XZ3NrZYzr5xoaty5jdxWG3shV5NkEqn2wGfjjehFSGhIf0aiBQeKw",
-  "version": 7
+  "registry_version": 8,
+  "signature": "YO5UwN_Y4beDMjS6MrM4kj2G9Ghdunmyq_kUiS7sIOxZnUmJz14CsebiDw44lOmsWyLa0U_FeW1UQZeDw4iTOA",
+  "version": 8
 }

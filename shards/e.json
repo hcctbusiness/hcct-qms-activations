@@ -329,7 +329,7 @@
       "h": "ec8b975870ce6905447c7e198077261b2d8f945f6f3af08379f5ab5f5a67e966",
       "m": "",
       "n": 5,
-      "s": "a",
+      "s": "r",
       "t": "herbal",
       "x": 0
     },
@@ -437,7 +437,7 @@
   "key_id": "hcct-qms-registry-2026-12",
   "prefix": "e",
   "product": "qms",
-  "registry_version": 7,
-  "signature": "cLIrbaxDd7kxEoMl1lWTXBdbE3D6Hk_WjCFiwC5ovf16ZaKwjAWq5BUqE7m31kRBFdA-91LEyDeFRqM94UoLWw",
-  "version": 7
+  "registry_version": 8,
+  "signature": "F_x9-hf6pBpSSk-tqlFRig2KNaXihsD3yq-frI2v5NtDGWc7ORoFySiotzVxWmlwIjP8CD73LOE1uO-tNvSJ0Q",
+  "version": 8
 }

@@ -46,15 +46,6 @@
       "x": 0
     },
     {
-      "e": "2027-03-31",
-      "h": "019594f4741cc9fb61da0238a5059578dd3905e16bd8d20ee5816925d8be4853",
-      "m": "",
-      "n": 5,
-      "s": "a",
-      "t": "herbal",
-      "x": 0
-    },
-    {
       "e": "2027-06-30",
       "h": "01a648dac4115517b6b6c50c85bc2525f405bcff78d63f2e0f8fa39a1cf5472f",
       "m": "",
@@ -383,7 +374,7 @@
       "h": "08e029c4e9ebc8605c86a61351d3ec1e39b38266db89fa8f680ff5546cf94640",
       "m": "",
       "n": null,
-      "s": "r",
+      "s": "a",
       "t": "complete",
       "x": 0
     },
@@ -470,6 +461,15 @@
     },
     {
       "e": "2027-06-30",
+      "h": "0b3724484b6d10eef133a17006056b0931a09cf0c80cbacaccf85a2ae44098db",
+      "m": "",
+      "n": 5,
+      "s": "a",
+      "t": "collagen",
+      "x": 0
+    },
+    {
+      "e": "2027-06-30",
       "h": "0baf19c22fee3c646f6320c7ec5988277148930f8f56aac902451cdccedb21d8",
       "m": "",
       "n": 5,
@@ -502,15 +502,6 @@
       "n": 5,
       "s": "a",
       "t": "viral-vector",
-      "x": 0
-    },
-    {
-      "e": "2027-06-30",
-      "h": "0c4b97f46b3c2ebeba0e450658ba419c03d3ac4a8c8956202638881ce4526b51",
-      "m": "",
-      "n": 5,
-      "s": "a",
-      "t": "radiopharmaceutical",
       "x": 0
     },
     {
@@ -707,7 +698,7 @@
   "key_id": "hcct-qms-registry-2026-12",
   "prefix": "0",
   "product": "qms",
-  "registry_version": 7,
-  "signature": "nX0bNFBW0TfIs0S7Z7dyM2Eg-ZRKj9wP05XxkDdIfWUw3h1LHrifdwLw-FtTB1RvWxrwnDlqsULpq31XFzHJtw",
-  "version": 7
+  "registry_version": 8,
+  "signature": "lcFm2g4zp03-RK04rqouUW2rGtN9mP1QC9lMROJUmVsvh4D5fs0YNIKWL2t5oShUexWyAA9YCUc2yW96ArKlsA",
+  "version": 8
 }

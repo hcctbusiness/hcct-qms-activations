@@ -131,7 +131,7 @@
       "h": "242a4e1dd0a1d16659731d4c4052ba762d7cf02e13a7951598441b1ee72b8e56",
       "m": "",
       "n": 5,
-      "s": "a",
+      "s": "r",
       "t": "small-molecule",
       "x": 0
     },
@@ -329,7 +329,7 @@
       "h": "29815330817b22a9d62cdc880e867facbdeb978fb32376a75c9a73ca53c553d3",
       "m": "",
       "n": 5,
-      "s": "r",
+      "s": "a",
       "t": "viral-vector",
       "x": 0
     },
@@ -563,7 +563,7 @@
   "key_id": "hcct-qms-registry-2026-12",
   "prefix": "2",
   "product": "qms",
-  "registry_version": 7,
-  "signature": "mt0KRG6yNV1QzCS2GOx57AHKU-kbVyC1RHk8CUH8fo5TI8jlWp2VjMKvatXVIBVINzyv-CDYMFn3BJiZOsazLw",
-  "version": 7
+  "registry_version": 8,
+  "signature": "OWNMB0XKtc36Eburmo77uzBjd0A6E0vE8xCE_d0kyfNxBLw5cip6mMHxFFuh3lnF1rLcLumw2dvW5An-Tf3kqg",
+  "version": 8
 }

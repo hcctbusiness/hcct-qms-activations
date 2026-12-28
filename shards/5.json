@@ -5,7 +5,7 @@
       "h": "50079c6af9ef90d2cd5b3fe8fef04bf8ef63b9ca4a612cddd9fa316f7a809cd1",
       "m": "",
       "n": 5,
-      "s": "a",
+      "s": "r",
       "t": "complete",
       "x": 0
     },
@@ -69,15 +69,6 @@
       "m": "",
       "n": null,
       "s": "a",
-      "t": "complete",
-      "x": 0
-    },
-    {
-      "e": "2027-12-13",
-      "h": "524d273890f5aa2b68b409a824a40b82898d24210efc4e9f0d0c60d6d2ced4a1",
-      "m": "",
-      "n": 5,
-      "s": "r",
       "t": "complete",
       "x": 0
     },
@@ -164,6 +155,15 @@
     },
     {
       "e": "2027-06-30",
+      "h": "549fe5315c2c4448df728a34c07b6e0a32b1367cfdd46f44d6671e0ea6820bd9",
+      "m": "",
+      "n": 5,
+      "s": "a",
+      "t": "gene-editing",
+      "x": 0
+    },
+    {
+      "e": "2027-06-30",
       "h": "54d0940b9d3113677fe62b30e7f2e6e70e4604f87443a126a8055f06ebb98ca7",
       "m": "",
       "n": 5,
@@ -194,7 +194,7 @@
       "h": "55398f701761631a522a7345ffbe8f5dd8698a95327a59fc82fff0d43ad2e6d4",
       "m": "",
       "n": 5,
-      "s": "r",
+      "s": "a",
       "t": "radiopharmaceutical",
       "x": 0
     },
@@ -509,7 +509,7 @@
   "key_id": "hcct-qms-registry-2026-12",
   "prefix": "5",
   "product": "qms",
-  "registry_version": 7,
-  "signature": "s_sUX52hQFSmhyq2wEvxzhuxQeBMY3NoRUg3RM6aoWp5N85RqNDpWqWc11bwUEZhF_o5O22-AikgGSyFaWt2vw",
-  "version": 7
+  "registry_version": 8,
+  "signature": "70-R1mhZIUI2gsGYC25UxNTI5t4_XWlIFBxjYf-HjNxllqv6gevEOKy2n0SLNN2p2NrLScIzYNIbESD0QrpePQ",
+  "version": 8
 }

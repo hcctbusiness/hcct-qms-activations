@@ -32,7 +32,7 @@
       "h": "f1b774b83ef277cdd43dfcdd28db4b7db92bae84250abc617ea8ee5d347c4e51",
       "m": "",
       "n": 5,
-      "s": "a",
+      "s": "r",
       "t": "peptide",
       "x": 0
     },
@@ -187,15 +187,6 @@
       "n": 5,
       "s": "a",
       "t": "peptide",
-      "x": 0
-    },
-    {
-      "e": "2027-06-30",
-      "h": "f5ecf6415863f66d77ccbac83a4bbbfba127c8580668d8e1eaeb843e979afa6c",
-      "m": "",
-      "n": 5,
-      "s": "a",
-      "t": "viral-vector",
       "x": 0
     },
     {
@@ -581,7 +572,7 @@
   "key_id": "hcct-qms-registry-2026-12",
   "prefix": "f",
   "product": "qms",
-  "registry_version": 7,
-  "signature": "AcXwLYhCEiBV9M6ZgcDRwOupwbK2wQh5OSNoq2WWObZxsUqkcFlNfJsMvxlC-zKAmFV9bHSfEz18Mtf9SgLKtQ",
-  "version": 7
+  "registry_version": 8,
+  "signature": "rcmTJhwDWXgbMjHL2EiLBGcwRFG8P5dcdhjgtNSjnMYDmZ6Dkl959RyxR_WRanWmHhErMARaGKM7mKJVODQikA",
+  "version": 8
 }

@@ -419,7 +419,7 @@
       "h": "cbe412245734434fca9bc1f6cfa2d90f192303d978fb35254a3450405a11626b",
       "m": "",
       "n": 5,
-      "s": "r",
+      "s": "a",
       "t": "exosome",
       "x": 0
     },
@@ -446,7 +446,7 @@
       "h": "cceaee9a359237e8c72c93eb1777025c90c1ba0ecf5513e51e64f0f81076b168",
       "m": "",
       "n": 5,
-      "s": "r",
+      "s": "a",
       "t": "complete",
       "x": 0
     },
@@ -545,7 +545,7 @@
   "key_id": "hcct-qms-registry-2026-12",
   "prefix": "c",
   "product": "qms",
-  "registry_version": 7,
-  "signature": "Q30VIUwGzNGCXDGib_5gJe6WQOA7PGfZw7jUYP7H3cJt_QqGHJmdcutU0r1T4v6NcQaeKygVyA5LhcKuxjZ4xQ",
-  "version": 7
+  "registry_version": 8,
+  "signature": "R0XNTcz0lpdMVyIlnLErIys_1JC7KpnHMXhJp5ofkvkCs0lCnG1I3WPaRI3ZJbRVN87Ur3y5-sjCFJjVoqm-AQ",
+  "version": 8
 }

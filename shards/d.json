@@ -248,7 +248,7 @@
       "h": "d78b460d56469d120752739c27fc59e35637d37dfd6c40e744bcfc02205f4123",
       "m": "",
       "n": 5,
-      "s": "a",
+      "s": "r",
       "t": "small-molecule",
       "x": 0
     },
@@ -275,7 +275,7 @@
       "h": "d80296b93e430f7340c7cc35fdef32ac45b0afdc84b32e73ac400a6bce4787ff",
       "m": "",
       "n": 5,
-      "s": "a",
+      "s": "r",
       "t": "antibody",
       "x": 0
     },
@@ -545,7 +545,7 @@
   "key_id": "hcct-qms-registry-2026-12",
   "prefix": "d",
   "product": "qms",
-  "registry_version": 7,
-  "signature": "oQwiksuVuqgYJqVDgGYowoxMYMOMBO6sMhToZLAA-HIAeet4Ozpe5WatwFbNxn26FcI5FGjJP652UmmNXx4niA",
-  "version": 7
+  "registry_version": 8,
+  "signature": "t5f97eXTfYu7w5gk-2zUe7sSACnnhRpoDgQbvkzVFOkxt3Tl0SXuszBnfukFLdW5PsrpCBbn7Dz6IU3Hvc23Ng",
+  "version": 8
 }
